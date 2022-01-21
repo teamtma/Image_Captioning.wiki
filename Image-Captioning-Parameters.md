@@ -5,4 +5,4 @@ Here is a list of each variable with a short description.
 
 * Training/validation set split (in data_prep.py): This adjusts the training vs validation set split of the image dataset. The current 80/20 split is probably good enough for now.
 
-* 
+* Second edition: Batch_size parameter can be also manipulated.

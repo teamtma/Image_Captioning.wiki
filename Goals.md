@@ -1,0 +1,5 @@
+This project is a implementation of the tensorflow image captioning with visual attention tutorial (https://www.tensorflow.org/tutorials/text/image_captioning).
+I am pursuing three goals out of this project:
+* Parametric study of the code to understand how it works and how sensitive it is to various parameters. This involves documenting all our findings on wiki pages here.
+* Product development. I would like the final product of this work to be either a website or an phone app where the users can upload/take a photo and the software would create a caption for it. If feasible, a hardware product would also be interesting (for example, an eyewear that equipped with a camera that would caption and read aloud the things it sees on the camera).
+* Advanced development. Taking this code and improving upon it and adding more capabilities.

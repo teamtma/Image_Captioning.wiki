@@ -5,7 +5,11 @@ Here is a list of each variable with a short description.
 
 * Training/validation set split (in data_prep.py): This adjusts the training vs validation set split of the image dataset. The current 80/20 split is probably good enough for now.
 
+* optimizer & loss_object current: adam --data_prep
+
 * Second edition: Batch_size parameter can be also manipulated.
+
+* changing keras applications, current:  inceptionV3 --image_process
 
 * System configuration parameters. I would like to know what each does. (from data_prep.py)
 BATCH_SIZE

@@ -11,14 +11,7 @@ Here is a list of each variable with a short description.
 
 * changing keras applications, current:  inceptionV3 --image_process
 
-* System configuration parameters. I would like to know what each does. (from data_prep.py)
-BATCH_SIZE
-BUFFER_SIZE
-embedding_dim
-units
-vocab_size
-features_shape
-attention_features_shape
+* System configuration parameters. I would like to know what each does. (from data_prep.py): BATCH_SIZE, BUFFER_SIZE, embedding_dim, units, vocab_size, features_shape, attention_features_shape
 
 * figsize values in eval.py   (figsize=(10, 10))
 

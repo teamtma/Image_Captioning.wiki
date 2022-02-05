@@ -6,3 +6,28 @@ Here is a list of each variable with a short description.
 * Training/validation set split (in data_prep.py): This adjusts the training vs validation set split of the image dataset. The current 80/20 split is probably good enough for now.
 
 * Second edition: Batch_size parameter can be also manipulated.
+
+* System configuration parameters. I would like to know what each does. (from data_prep.py)
+BATCH_SIZE
+BUFFER_SIZE
+embedding_dim
+units
+vocab_size
+features_shape
+attention_features_shape
+
+* figsize values in eval.py   (figsize=(10, 10))
+
+* resize parameter in eval.py    resize(attention_plot[l], (8, 8))
+
+* Image resize parameter in image_process.py    tf.image.resize(img, (299, 299))
+
+* batch size in image_process.py    num_parallel_calls=tf.data.experimental.AUTOTUNE).batch(4)
+
+* top_k in main.py
+
+* EPOCHS in main.py
+
+* all the batch sizes of 64 in model.py
+
+* max_to_keep from checkpoints in model.py
